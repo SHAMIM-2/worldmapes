@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Bangladesh",
+    "iso_code": "BGD",
+    "capital": "Dhaka",
+    "region": "Asia",
+    "population": 171000000,
+    "area_km2": 148460,
+    "official_language": "Bengali",
+    "currency": "BDT",
+    "landmarks": ["Sundarbans", "Cox's Bazar"],
+    "history_note": "1971 সালে স্বাধীনতা লাভ করে।"
+  },
+  {
+    "name": "India",
+    "iso_code": "IND",
+    "capital": "New Delhi",
+    "region": "Asia",
+    "population": 1424000000,
+    "area_km2": 3287263,
+    "official_language": "Hindi, English",
+    "currency": "INR",
+    "landmarks": ["Taj Mahal", "Red Fort"],
+    "history_note": "1947 সালে ব্রিটিশ শাসন থেকে স্বাধীনতা পায়।"
+  },
+  {
+    "name": "United States",
+    "iso_code": "USA",
+    "capital": "Washington, D.C.",
+    "region": "Americas",
+    "population": 334000000,
+    "area_km2": 9833520,
+    "official_language": "None (de facto English)",
+    "currency": "USD",
+    "landmarks": ["Statue of Liberty", "Grand Canyon"],
+    "history_note": "1776 সালে স্বাধীনতা ঘোষণা করে।"
+  },
+  {
+    "name": "Canada",
+    "iso_code": "CAN",
+    "capital": "Ottawa",
+    "region": "Americas",
+    "population": 39000000,
+    "area_km2": 9984670,
+    "official_language": "English, French",
+    "currency": "CAD",
+    "landmarks": ["Niagara Falls", "Banff National Park"],
+    "history_note": "1867 সালে কনফেডারেশন গঠন হয়।"
+  },
+  {
+    "name": "United Kingdom",
+    "iso_code": "GBR",
+    "capital": "London",
+    "region": "Europe",
+    "population": 67000000,
+    "area_km2": 243610,
+    "official_language": "English",
+    "currency": "GBP",
+    "landmarks": ["Big Ben", "Stonehenge"],
+    "history_note": "শিল্প বিপ্লবের সূচনা এখানেই হয়।"
+  },
+  {
+    "name": "Germany",
+    "iso_code": "DEU",
+    "capital": "Berlin",
+    "region": "Europe",
+    "population": 83400000,
+    "area_km2": 357386,
+    "official_language": "German",
+    "currency": "EUR",
+    "landmarks": ["Brandenburg Gate", "Neuschwanstein Castle"],
+    "history_note": "1990 সালে পূর্ব ও পশ্চিম জার্মানির একত্রীকরণ হয়।"
+  },
+  {
+    "name": "Japan",
+    "iso_code": "JPN",
+    "capital": "Tokyo",
+    "region": "Asia",
+    "population": 124000000,
+    "area_km2": 377975,
+    "official_language": "Japanese",
+    "currency": "JPY",
+    "landmarks": ["Mount Fuji", "Kyoto Temples"],
+    "history_note": "দ্বিতীয় বিশ্বযুদ্ধের পর দ্রুত শিল্পোন্নত দেশ হয়।"
+  },
+  {
+    "name": "Australia",
+    "iso_code": "AUS",
+    "capital": "Canberra",
+    "region": "Oceania",
+    "population": 26000000,
+    "area_km2": 7692024,
+    "official_language": "English",
+    "currency": "AUD",
+    "landmarks": ["Sydney Opera House", "Great Barrier Reef"],
+    "history_note": "1788 সালে ব্রিটিশ উপনিবেশ হিসেবে শুরু হয়।"
+  },
+  {
+    "name": "Brazil",
+    "iso_code": "BRA",
+    "capital": "Brasília",
+    "region": "Americas",
+    "population": 216000000,
+    "area_km2": 8515767,
+    "official_language": "Portuguese",
+    "currency": "BRL",
+    "landmarks": ["Christ the Redeemer", "Amazon Rainforest"],
+    "history_note": "1822 সালে পর্তুগালের কাছ থেকে স্বাধীনতা লাভ করে।"
+  },
+  {
+    "name": "South Africa",
+    "iso_code": "ZAF",
+    "capital": "Pretoria, Cape Town, Bloemfontein",
+    "region": "Africa",
+    "population": 60000000,
+    "area_km2": 1221037,
+    "official_language": "11 official languages (incl. English, Afrikaans, Zulu)",
+    "currency": "ZAR",
+    "landmarks": ["Table Mountain", "Kruger National Park"],
+    "history_note": "1994 সালে Nelson Mandela প্রথম কৃষ্ণাঙ্গ প্রেসিডেন্ট হন।"
+  }
+]

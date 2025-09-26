@@ -1,0 +1,44 @@
+header{
+    width: 100%;
+    background-color: var(--headerbg-color);
+}
+.main-nav{
+    background-color: var(--headerbg-color);
+    color: var(--text-color);
+    padding: 2rem 1rem;
+    
+}
+.nav-left{
+    font-size: 3rem;
+    text-transform: uppercase;
+    font-weight: bolder;
+    letter-spacing: 0.3rem;
+}
+.nav-right{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 6rem;
+    font-size: 2rem;
+    text-transform: capitalize;
+}
+.active{
+    color: blue;
+}
+.header-li{
+    position: relative;
+
+}
+.header-li::after{
+    position: absolute;
+    content: "";
+    height: 100%;
+    width: 0;
+    bottom: -0.3rem;
+    left: 0;
+    border-bottom: 0.2rem solid white;
+    transition: all 0.5s linear;
+}
+.header-li:hover::after{
+    width: 100%;
+}

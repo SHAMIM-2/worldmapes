@@ -1,0 +1,19 @@
+.section-searchFilter{
+    padding: 3rem 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+.section-searchFilter .input input{
+    padding: 1rem;
+    border-radius: 2rem;
+    font-size: 1.5rem;
+}
+.section-searchFilter .select select{
+    padding: 1rem;
+}
+.section-searchFilter .abtn button{
+    width: 15rem;
+}
+.section-searchFilter .dbtn button{
+    width: 15rem;
+}

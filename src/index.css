@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+    
+}
+:root{
+    --mainbg-color:black;
+    --headerbg-color:rgb(53, 51, 51);
+    --boxshado-box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    --text-color:white;
+    --box-background: radial-gradient(circle,rgb(31, 29, 29) 28%, rgb(5, 5, 14) 81%, rgb(25, 25, 49) 100%);
+}
+
+.contener{
+    width: 140rem;
+    margin: 0 auto;
+}
+.grid{
+    display: grid;
+}
+.grid-2-colum{
+    grid-template-columns: repeat(2,1fr);
+}
+.grid-3-colum{
+    grid-template-columns: repeat(3,1fr);
+}
+.grid-4-colum{
+    grid-template-columns: repeat(4,1fr);
+}
+
+a,li{
+    list-style: none;
+    text-decoration: none;
+    color: var(--text-color);
+}
+body{
+    background-color: black;
+    color: var(--text-color);
+    overflow-x: hidden;
+}
+
+
+
+/* miyaqery */
+@media (min-width: 1300px) and (max-width: 1500px) {
+  html {
+    font-size: 46%;
+  }
+}
+@media (min-width: 1000px) and (max-width: 1300px) {
+  html {
+    font-size: 36%;
+  }
+}
+@media (min-width: 700px) and (max-width: 999px) {
+  html {
+    font-size: 33%;
+  }
+}
+@media (min-width: 400px) and (max-width: 699px) {
+  html {
+    font-size: 30%;
+  }
+  .main-div{
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(1,1fr);
+    justify-content: center;
+    }
+    .div-left {
+        order: 2; /* optional */
+    }
+
+    .div-right {
+        order: 1; /* এইটা কাজ করবে */
+    }
+    .about-contant ul{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .kkkkkk ul{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .section-searchFilter{
+    padding: 1rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    }
+}
+
+@media (min-width: 200px) and (max-width: 399px) {
+  html {
+    font-size: 35%;
+  }
+  .main-div{
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(1,1fr);
+    justify-content: center;
+    }
+    .div-left {
+        order: 2; /* optional */
+    }
+
+    .div-right {
+        order: 1; /* এইটা কাজ করবে */
+    }
+    .about-contant ul{
+        grid-template-columns: repeat(1,1fr);
+        place-items: center;
+    }
+    .about-contant ul li{
+        display: flex;
+        justify-content: center;
+    }
+    .kkkkkk ul{
+        grid-template-columns: repeat(1,1fr);
+    }
+    .section-searchFilter{
+    padding: 1rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    }
+}
